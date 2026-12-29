@@ -28,7 +28,7 @@
 - **Broad controller support:** Tracks PlayStation (DualSense, DualShock 4), Xbox, Nintendo (Switch Pro, Joy-Con), and MFi controllers natively.
 - **Non-activating battery HUD:** Shows a floating capsule alert, sound, and system notification for low battery (5%–35%) and full charge (100%) without stealing focus from full-screen games.
 - **Battery drain estimate:** Shows remaining battery time in the popout once enough discharging data is observed.
-- **System integration & updates:** Supports **Open at Login**, sleep/wake refresh, one-click **Game Controller Settings…**, and in-app **Check for Updates…**.
+- **System integration & updates:** Supports **Launch at Login**, sleep/wake refresh, one-click **Game Controller Settings…**, and in-app **Check for Updates…**.
 
 ## How it compares
 
@@ -45,7 +45,7 @@
 
 ## Install
 
-Download **`gamepad-battery-v1.4.1.dmg`** from [Releases](https://github.com/passs0/gamepad-battery/releases/latest) and drag `Gamepad Battery.app` to `/Applications`.
+Download **`gamepad-battery-v1.5.0.dmg`** from [Releases](https://github.com/passs0/gamepad-battery/releases/latest) and drag `Gamepad Battery.app` to `/Applications`.
 
 If Gatekeeper blocks the first launch:
 ```zsh
